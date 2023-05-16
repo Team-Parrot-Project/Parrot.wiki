@@ -1,3 +1,1 @@
-# MERN Productivity App - Parrot
-
-This is a productivity web application built using the MERN stack (MongoDB, Express, React, Node.js). It allows users to create projects, tasks, and track progress. The README includes wireframes and documentation to help users navigate and use the app effectively.
+Welcome to the homepage of the Parrot Project Management GitHub Wiki. This collaborative platform is your ultimate resource for in-depth documentation and valuable insights into our project management app, Parrot. Dive into our Wiki to discover installation guides, API references, user tutorials, and best practices. Here, you'll find everything you need to master the art of efficient project management and unleash the full potential of Parrot. Explore our Wiki to empower yourself with the knowledge necessary to navigate and excel in the world of project management with Parrot.
