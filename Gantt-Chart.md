@@ -5,7 +5,8 @@ We Implemented an intuitive user experience for the Gantt chart visualization in
 By integrating the Gantt chart with the application's state, this enabled real-time updates and synchronization with the project data.
 
 
-##Moment.js
+## Moment.js
+
 Moment.js is a popular JavaScript library that provides extensive date and time manipulation capabilities. In the context of the Frappe Gantt chart, Moment.js is used to handle various date-related tasks and calculations, making it easier to work with time-based data in the chart.
 
 Here are a few key functionalities of Moment.js within the Frappe Gantt chart:
