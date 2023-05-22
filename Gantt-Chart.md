@@ -4,6 +4,26 @@ We Implemented an intuitive user experience for the Gantt chart visualization in
 
 By integrating the Gantt chart with the application's state, this enabled real-time updates and synchronization with the project data.
 
+## Frappe-Gantt
+
+Frappe Gantt is a JavaScript library that enables the creation of interactive and visually appealing Gantt charts in web applications. It is built on top of the Frappe framework, which is a full-stack web framework that emphasizes simplicity and ease of use. When explaining Frappe Gantt in a technical interview, you can highlight the following points:
+
+1. Gantt Chart Visualization: Frappe Gantt provides a user-friendly and intuitive way to visualize project timelines and schedules using Gantt charts. A Gantt chart is a horizontal bar chart that displays tasks or activities along a timeline. It helps project managers, developers, and stakeholders visualize task dependencies, durations, and progress.
+
+1. Interactive Features: Frappe Gantt allows users to interact with the chart, making it more dynamic and engaging. Users can drag and drop tasks to change their start and end dates, update task progress, and modify other properties. These interactive features provide an interactive and collaborative experience, allowing users to easily update and track project schedules.
+
+1. Task Dependencies: Frappe Gantt supports task dependencies, enabling the representation of relationships between different tasks. You can define dependencies such as "start-to-start," "finish-to-start," "start-to-finish," or "finish-to-finish." This feature helps visualize task dependencies and ensures that changes to task durations or schedules automatically update dependent tasks.
+
+1. Customization and Styling: Frappe Gantt offers a range of customization options to tailor the appearance and behavior of the Gantt chart to suit specific project requirements. You can customize colors, labels, tooltips, and other visual aspects to match the project's branding or design guidelines. Additionally, Frappe Gantt provides various event hooks and APIs that allow developers to extend and modify the behavior of the chart.
+
+1. Integration and Data Binding: Frappe Gantt can be easily integrated into web applications built with different front-end frameworks such as React, Angular, or Vue.js. It supports data binding, allowing you to bind the Gantt chart to a data source, such as JSON or a database, to dynamically update the chart based on changes to the underlying data.
+
+1. Responsiveness: Frappe Gantt is designed to be responsive and mobile-friendly. It adapts to different screen sizes and devices, ensuring that the Gantt chart remains accessible and usable on desktops, tablets, and smartphones.
+
+1. Open Source and Community Support: Frappe Gantt is an open-source project, which means it is freely available for use, modification, and contribution. It has an active community of developers who provide support, contribute bug fixes and enhancements, and share knowledge and resources.
+
+Frappe Gantt simplifies the process of creating and managing Gantt charts in web applications. It offers an intuitive interface, interactive features, customization options, and easy integration with existing projects. By leveraging Frappe Gantt, developers can enhance project management capabilities and provide visual representations of timelines, tasks, and dependencies.
+
 
 ## Moment.js
 
