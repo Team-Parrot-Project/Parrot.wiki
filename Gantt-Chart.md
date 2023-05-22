@@ -4,6 +4,8 @@ We Implemented an intuitive user experience for the Gantt chart visualization in
 
 By integrating the Gantt chart with the application's state, this enabled real-time updates and synchronization with the project data.
 
+--------------------------------------------
+
 ## Frappe-Gantt
 
 Frappe Gantt is a JavaScript library that enables the creation of interactive and visually appealing Gantt charts in web applications. It is built on top of the Frappe framework, which is a full-stack web framework that emphasizes simplicity and ease of use. When explaining Frappe Gantt in a technical interview, you can highlight the following points:
@@ -24,6 +26,7 @@ Frappe Gantt is a JavaScript library that enables the creation of interactive an
 
 Frappe Gantt simplifies the process of creating and managing Gantt charts in web applications. It offers an intuitive interface, interactive features, customization options, and easy integration with existing projects. By leveraging Frappe Gantt, developers can enhance project management capabilities and provide visual representations of timelines, tasks, and dependencies.
 
+--------------------------------------------
 
 ## Moment.js
 
@@ -40,6 +43,8 @@ Here are a few key functionalities of Moment.js within the Frappe Gantt chart:
 1. Displaying Relative Time: Moment.js allows you to display time in a human-readable manner, such as showing how long ago an event occurred (e.g., "3 hours ago" or "2 days ago"). This feature is useful for presenting time-related information in a user-friendly way within the Gantt chart.
 
 Overall, Moment.js simplifies the handling and manipulation of dates and times, enabling the Frappe Gantt chart to accurately represent and interact with time-based data. It provides a rich set of functionalities that assist in parsing, formatting, calculating, comparing, and displaying dates and times, making it an essential tool for managing temporal aspects within the chart.
+
+--------------------------------------------
 
 ## Snap.svg
 
@@ -62,6 +67,8 @@ When explaining Snap.svg in a technical interview, you could highlight the follo
 1. Cross-Browser Compatibility: Snap.svg is designed to work seamlessly across different browsers, ensuring consistent SVG rendering and interaction on various platforms.
 
 By leveraging the capabilities of Snap.svg, developers can create dynamic, interactive, and visually appealing SVG graphics that can be integrated into web applications, data visualizations, games, and other projects.
+
+--------------------------------------------
 
 ## SASS 
 
