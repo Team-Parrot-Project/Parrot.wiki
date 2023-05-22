@@ -1,6 +1,7 @@
 ## Features
 
-- Create projects
-- Create tasks
-- Assign tasks to users
-- Track progress
+- Project CRUD
+- Task CRUD
+- OpenAi API
+- Gantt Chart
+- Live Notifications
