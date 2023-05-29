@@ -1,7 +1,6 @@
 ## `User`
 
-| Field Name     | Data Type             | Details    | References |
-| -------------- | --------------------- | ----------- | ---------- |
+| *Field Name*     | *Data Type*             | *Details*    | *References* |
 | email          | String                | Required        | N/A        |
 | username       | String                | Required        | N/A        |
 | hashedPassword | String                | Required        | N/A        |
