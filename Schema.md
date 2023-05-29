@@ -37,3 +37,13 @@
 | createdAt     | Date (Auto Generated) | Auto, Tracks creation time |
 | updatedAt     | Date (Auto Generated) | Auto, Tracks update time   |
 
+## `Notification`
+| Field Name | Data Type             | Details                      |
+| ---------- | --------------------- | ---------------------------- |
+| message    | String                | Optional                     |
+| target     | String                | Optional                     |
+| task       | ObjectId              | Optional, References Task    |
+| project    | ObjectId              | Optional, References Project |
+| admin      | ObjectId              | Optional, References User    |
+| createdAt  | Date (Auto Generated) | Auto, Tracks creation time   |
+| updatedAt  | Date (Auto Generated) | Auto, Tracks update time     |
